@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Stock</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f9; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .producto { border-bottom: 1px solid #eee; padding: 10px 0; display: flex; justify-content: space-between; }
+        .bajo-stock { color: #d9534f; font-weight: bold; }
+        button { background: #5cb85c; color: white; border: none; padding: 10px; cursor: pointer; border-radius: 4px; }
+        #mensaje { margin-top: 20px; padding: 10px; border-left: 4px solid #5bc0de; background: #eef9fc; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Inventario de Productos</h1>
+        <div id="lista-productos"></div>
+        
+        <hr>
+        
+        <h3>Acciones</h3>
+        <button id="btn-mensaje">Verificar Reposición</button>
+        <div id="mensaje"></div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+</body>
+</html>
