@@ -68,7 +68,7 @@ El pipeline se ejecuta automáticamente cuando se realiza un `push` o un `pull r
 
 - `main`: rama principal estable.
 - `develop`: rama de integración previa a main.
-- `dev/silveyra-stock`: desarrollo de lógica de stock.
+- `dev/Usui-stock`: desarrollo de lógica de stock.
 - `dev/stupniki-tests`: pruebas unitarias.
 - `dev/tarnowski-ui`: integración de interfaz.
 - `dev/waniukiewicz-ci`: configuración de CI/CD y linter.
