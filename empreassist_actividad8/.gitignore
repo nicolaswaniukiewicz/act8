@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Archivos de log de errores
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Carpeta de compilación de Vite
+dist/
+dist-ssr/
+*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
